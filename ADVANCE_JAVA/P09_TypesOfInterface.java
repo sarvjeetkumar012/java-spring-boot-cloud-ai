@@ -1,4 +1,4 @@
-package ADVANCE_JAVA;
+package Advance_java;
 
 import java.util.function.Consumer;
 import java.util.function.Function;

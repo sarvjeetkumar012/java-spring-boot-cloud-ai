@@ -1,4 +1,4 @@
-package ADVANCE_JAVA;
+package Advance_java;
 
 /**
  * 2. INNER CLASSES IN JAVA (5 Examples: Easy to Hard)

@@ -1,4 +1,4 @@
-package ADVANCE_JAVA;
+package Advance_java;
 
 /**
  * 4. INTERFACE IN JAVA (5 Examples: Easy to Hard)

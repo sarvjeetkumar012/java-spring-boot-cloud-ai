@@ -1,4 +1,4 @@
-package ADVANCE_JAVA;
+package Advance_java;
 
 /**
  * 6. ENUM WITH IF AND SWITCH (5 Examples: Easy to Hard)

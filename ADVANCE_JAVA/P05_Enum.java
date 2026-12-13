@@ -1,4 +1,4 @@
-package ADVANCE_JAVA;
+package Advance_java;
 
 import java.util.EnumMap;
 import java.util.EnumSet;

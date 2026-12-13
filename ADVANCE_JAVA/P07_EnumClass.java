@@ -1,4 +1,4 @@
-package ADVANCE_JAVA;
+package Advance_java;
 
 /**
  * 7. ENUM AS A CLASS IN JAVA (5 Examples: Easy to Hard)
